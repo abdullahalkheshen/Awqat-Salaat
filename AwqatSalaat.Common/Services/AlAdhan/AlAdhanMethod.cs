@@ -4,8 +4,8 @@ namespace AwqatSalaat.Services.AlAdhan
 {
     public enum AlAdhanMethod : byte
     {
-        // Values 0 and 7 are omitted, we don't support Shia
-
+        [Description("Shia Ithna-Ashari, Leva Institute, Qum")]
+        Jafari = 0,
         [Description("University of Islamic Sciences, Karachi")]
         Karachi = 1,
         [Description("Islamic Society of North America")]

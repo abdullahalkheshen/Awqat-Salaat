@@ -21,6 +21,7 @@ namespace AwqatSalaat.Services.Methods
             new GermanyMethod(),
             new GulfMethod(),
             new IsnaMethod(),
+            new JafariMethod(),
             new JakimMethod(),
             new JordanMethod(),
             new KarachiMethod(),

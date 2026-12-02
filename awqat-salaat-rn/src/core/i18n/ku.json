@@ -1,0 +1,80 @@
+{
+  "prayers": {
+    "fajr": "بانگی بەیانی",
+    "shuruq": "هەڵهاتنی خۆر",
+    "dhuhr": "نیوەڕۆ",
+    "asr": "عەسر",
+    "maghrib": "ئاوابوون",
+    "isha": "عیشا"
+  },
+  "state": {
+    "coming": "دێت",
+    "next": "دواتر",
+    "near": "نزیک دەبێتەوە",
+    "entered": "هاتووە",
+    "enteredRecently": "تازە هاتووە",
+    "passed": "تێپەڕیوە"
+  },
+  "settings": {
+    "title": "ڕێکخستنەکان",
+    "service": "خزمەتگوزاری",
+    "serviceDescription": "سەرچاوەی کاتەکانی نوێژ",
+    "method": "ڕێگای حیساب",
+    "methodDescription": "بەکاردێت بۆ حیسابکردنی کاتەکانی نوێژ",
+    "school": "قوتابخانەی یاسایی",
+    "schoolDescription": "ڕێگای یاسایی عەسر",
+    "schoolStandard": "ستاندارد (شافعی/مالکی/حەنبەلی)",
+    "schoolHanafi": "حەنەفی",
+    "location": "شوێن",
+    "country": "وڵات",
+    "city": "شار",
+    "latitude": "هێلی پانی",
+    "longitude": "هێلی درێژی",
+    "language": "زمان",
+    "save": "پاشەکەوتکردن",
+    "cancel": "پاشگەزبوونەوە",
+    "showSeconds": "نیشاندانی چرکە",
+    "compactMode": "دۆخی کۆمپاکت",
+    "adhanSound": "دەنگی بانگ",
+    "adhanSoundDescription": "دەنگی بانگ کارپێدەکرێت کاتێک بانگدەدرێت",
+    "theme": "ڕووکار",
+    "minutesShort": "خولەک"
+  },
+  "themes": {
+    "auto": "خۆکارانە (سیستەم)",
+    "dark": "تاریک",
+    "light": "ڕووناک"
+  },
+  "accents": {
+    "gold": "زێڕی",
+    "blue": "شین",
+    "green": "سەوز",
+    "red": "سوور",
+    "yellow": "زەرد",
+    "teal": "سەوزی کاڵ",
+    "orange": "پرتەقاڵی",
+    "purple": "وەنەوشەیی",
+    "pink": "پەمەیی"
+  },
+  "notifications": {
+    "dismiss": "بەلاوەنان",
+    "stopSound": "وەستاندنی دەنگ",
+    "prayerTimeEntered": "ئێستا کاتی بانگدانە {{prayer}}",
+    "prayerTimeSoon": "کاتی بانگ نزیک دەبێتەوە {{prayer}}"
+  },
+  "calendar": {
+    "hijri": "کۆچی",
+    "gregorian": "زایینی",
+    "title": "ساڵنامە"
+  },
+  "contextMenu": {
+    "show": "نیشاندان",
+    "hide": "شاردنەوە",
+    "quit": "کۆتای پێهێنان"
+  },
+  "about": {
+    "visitProject": "سەردانی پرۆژەکە بکە",
+    "contact": "پەیوەندی بکە",
+    "checkForUpdates": "دڵنیاکردنووە لە نوێبوونە"
+  }
+}
